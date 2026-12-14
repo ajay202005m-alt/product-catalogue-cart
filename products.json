@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Everyday Canvas Sneakers",
+    "category": "Footwear",
+    "price": 2499,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900&auto=format&fit=crop&q=85",
+    "alt": "Red athletic sneaker on a clean background",
+    "description": "Lightweight everyday sneakers with a cushioned sole."
+  },
+  {
+    "id": 2,
+    "name": "Minimal Leather Backpack",
+    "category": "Accessories",
+    "price": 3299,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=900&auto=format&fit=crop&q=85",
+    "alt": "Minimal dark backpack photographed outdoors",
+    "description": "A roomy, clean-lined backpack for work and travel."
+  },
+  {
+    "id": 3,
+    "name": "Classic Analog Watch",
+    "category": "Accessories",
+    "price": 4599,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=900&auto=format&fit=crop&q=85",
+    "alt": "Classic wristwatch with a dark strap",
+    "description": "A timeless everyday watch with a refined dial."
+  },
+  {
+    "id": 4,
+    "name": "Studio Wireless Headphones",
+    "category": "Electronics",
+    "price": 5999,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900&auto=format&fit=crop&q=85",
+    "alt": "Wireless over-ear headphones",
+    "description": "Comfortable over-ear audio for focus and downtime."
+  },
+  {
+    "id": 5,
+    "name": "Ceramic Coffee Mug",
+    "category": "Home",
+    "price": 599,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=900&auto=format&fit=crop&q=85",
+    "alt": "Ceramic coffee cup on a table",
+    "description": "A handmade-look ceramic mug for your daily brew."
+  },
+  {
+    "id": 6,
+    "name": "Modern Desk Lamp",
+    "category": "Home",
+    "price": 1899,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=900&auto=format&fit=crop&q=85",
+    "alt": "Modern desk lamp illuminating a workspace",
+    "description": "Warm, focused lighting in a minimal silhouette."
+  },
+  {
+    "id": 7,
+    "name": "Cotton Everyday T-Shirt",
+    "category": "Clothing",
+    "price": 899,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=900&auto=format&fit=crop&q=85",
+    "alt": "Plain white cotton t-shirt",
+    "description": "A soft cotton staple with a relaxed everyday fit."
+  },
+  {
+    "id": 8,
+    "name": "Classic Denim Jacket",
+    "category": "Clothing",
+    "price": 2799,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=900&auto=format&fit=crop&q=85",
+    "alt": "Blue denim jacket",
+    "description": "A versatile denim layer that works all year."
+  },
+  {
+    "id": 9,
+    "name": "Running Performance Shoes",
+    "category": "Footwear",
+    "price": 3899,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900&auto=format&fit=crop&q=85",
+    "alt": "Performance running shoe in bright red",
+    "description": "Responsive cushioning for training and everyday movement."
+  },
+  {
+    "id": 10,
+    "name": "Polarized Sunglasses",
+    "category": "Accessories",
+    "price": 1499,
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=900&auto=format&fit=crop&q=85",
+    "alt": "Modern sunglasses on a neutral surface",
+    "description": "A lightweight frame with a classic everyday shape."
+  },
+  {
+    "id": 11,
+    "name": "Bluetooth Portable Speaker",
+    "category": "Electronics",
+    "price": 2499,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=900&auto=format&fit=crop&q=85",
+    "alt": "Compact portable wireless speaker",
+    "description": "Compact sound for your desk, room, or weekend away."
+  },
+  {
+    "id": 12,
+    "name": "Insulated Water Bottle",
+    "category": "Home",
+    "price": 799,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=900&auto=format&fit=crop&q=85",
+    "alt": "Reusable stainless steel water bottle",
+    "description": "A reusable bottle designed to keep drinks at temperature."
+  },
+  {
+    "id": 13,
+    "name": "Everyday Running Cap",
+    "category": "Clothing",
+    "price": 699,
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=900&auto=format&fit=crop&q=85",
+    "alt": "Minimal baseball cap",
+    "description": "A breathable cap for sunny walks and active days."
+  },
+  {
+    "id": 14,
+    "name": "Wireless Charging Pad",
+    "category": "Electronics",
+    "price": 1299,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1591290619762-c588c8b9a6b1?w=900&auto=format&fit=crop&q=85",
+    "alt": "Wireless phone charging pad",
+    "description": "A simple charging spot that keeps your desk tidy."
+  },
+  {
+    "id": 15,
+    "name": "Soft Knit Throw",
+    "category": "Home",
+    "price": 2199,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1600369671236-e74521d4b6ad?w=900&auto=format&fit=crop&q=85",
+    "alt": "Soft textured throw blanket on a sofa",
+    "description": "A cozy textured layer for slow evenings at home."
+  }
+]
